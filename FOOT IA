@@ -1,3 +1,5 @@
+
+
 <!DOCTYPE html>
 
 <html lang="fr">
@@ -8,97 +10,165 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>FOOT IA - Intelligence Football</title>
+<title>FOOT AI - Intelligence Football</title>
 
 <style>
 
+* {
+
+  box-sizing: border-box;
+
+}
+
 body {
 
-    margin: 0;
+  margin: 0;
 
-    font-family: Arial, sans-serif;
+  font-family: Arial, sans-serif;
 
-    background: #071b13;
+  background: #071b16;
 
-    color: white;
-
-    text-align: center;
+  color: white;
 
 }
 
 header {
 
-    background: #0c3020;
+  background: #0b3527;
 
-    padding: 25px;
+  padding: 25px 15px;
 
-}
-
-h1 {
-
-    color: #20e878;
-
-    font-size: 38px;
+  text-align: center;
 
 }
 
-main {
+header h1 {
 
-    padding: 30px 15px;
+  color: #22e68b;
+
+  font-size: 32px;
+
+}
+
+header p {
+
+  color: #d5eee3;
+
+}
+
+.container {
+
+  max-width: 650px;
+
+  margin: 25px auto;
+
+  padding: 15px;
 
 }
 
 .card {
 
-    background: #123b29;
+  background: #123629;
 
-    padding: 25px;
+  padding: 20px;
 
-    border-radius: 15px;
+  border-radius: 12px;
 
-    max-width: 450px;
-
-    margin: 20px auto;
+  margin-bottom: 20px;
 
 }
 
-input {
+h2 {
 
-    width: 85%;
+  color: #22e68b;
 
-    padding: 13px;
+}
 
-    margin: 10px;
+label {
 
-    border-radius: 8px;
+  display: block;
 
-    border: none;
+  margin-top: 15px;
+
+}
+
+input, select {
+
+  width: 100%;
+
+  padding: 14px;
+
+  margin-top: 7px;
+
+  border: none;
+
+  border-radius: 7px;
+
+  font-size: 16px;
 
 }
 
 button {
 
-    background: #20e878;
+  width: 100%;
 
-    color: #071b13;
+  padding: 15px;
 
-    padding: 14px 25px;
+  margin-top: 18px;
 
-    border: none;
+  background: #16c979;
 
-    border-radius: 8px;
+  color: #052419;
 
-    font-weight: bold;
+  border: none;
 
-    cursor: pointer;
+  border-radius: 7px;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background: #0eaa62;
+
+}
+
+#resultat {
+
+  display: none;
+
+  background: #0b4932;
+
+  padding: 18px;
+
+  border-radius: 10px;
+
+  margin-top: 20px;
+
+  line-height: 1.7;
+
+}
+
+.note {
+
+  color: #b9d8ca;
+
+  font-size: 13px;
 
 }
 
 footer {
 
-    padding: 20px;
+  text-align: center;
 
-    color: #aaa;
+  padding: 20px;
+
+  color: #aaa;
 
 }
 
@@ -110,53 +180,91 @@ footer {
 
 <header>
 
-    <h1>FOOT IA</h1>
+  <h1>⚽ FOOT AI</h1>
 
-    <p>L'intelligence artificielle au service du football</p>
+  <p>L'intelligence artificielle au service du football</p>
 
 </header>
 
-<main>
+<div class="container">
 
-    <h2>Bienvenue sur FOOT IA</h2>
+  <div class="card">
 
-    <p>Découvrez le football autrement grâce à l'intelligence artificielle.</p>
+    <h2>🤖 Analyse d'un match</h2>
 
-    <div class="card">
+    <label>Équipe à domicile</label>
 
-        <h2>Analyse de match</h2>
+    <input id="equipe1" type="text"
 
-        <input id="equipe1" placeholder="Équipe à domicile">
+    placeholder="Ex : Real Madrid">
 
-        <input id="equipe2" placeholder="Équipe à l'extérieur">
+    <label>Équipe à l'extérieur</label>
 
-        <br><br>
+    <input id="equipe2" type="text"
 
-        <button onclick="analyser()">Analyser le match</button>
+    placeholder="Ex : Barcelone">
 
-        <p id="resultat"></p>
+    <label>Compétition</label>
 
-    </div>
+    <select id="competition">
 
-    <div class="card">
+      <option value="">Choisir une compétition</option>
 
-        <h2>Nos objectifs</h2>
+      <option>Ligue des Champions</option>
 
-        <p>Analyse des équipes</p>
+      <option>Premier League</option>
 
-        <p>Statistiques du football</p>
+      <option>La Liga</option>
 
-        <p>Informations sur les matchs</p>
+      <option>Ligue 1</option>
 
-        <p>Prédictions intelligentes à développer</p>
+      <option>Bundesliga</option>
 
-    </div>
+      <option>Serie A</option>
 
-</main>
+      <option>Autre</option>
+
+    </select>
+
+    <button onclick="analyser()">
+
+      ANALYSER LE MATCH
+
+    </button>
+
+    <div id="resultat"></div>
+
+    <p class="note">
+
+      Les résultats affichés sont une démonstration.
+
+      Les statistiques réelles seront connectées ultérieurement.
+
+    </p>
+
+  </div>
+
+  <div class="card">
+
+    <h2>Nos fonctionnalités</h2>
+
+    <p>📊 Analyse des performances</p>
+
+    <p>⚽ Comparaison des équipes</p>
+
+    <p>📈 Étude des statistiques</p>
+
+    <p>🤖 Prédictions basées sur les données</p>
+
+  </div>
+
+</div>
 
 <footer>
 
-    © 2026 FOOT IA - Tous droits réservés
+  FOOT AI © 2026
+
+  <p>Analyse football intelligente</p>
 
 </footer>
 
@@ -164,25 +272,47 @@ footer {
 
 function analyser() {
 
-    let e1 = document.getElementById("equipe1").value;
+  const equipe1 = document.getElementById("equipe1").value.trim();
 
-    let e2 = document.getElementById("equipe2").value;
+  const equipe2 = document.getElementById("equipe2").value.trim();
 
-    if (e1 === "" || e2 === "") {
+  const competition = document.getElementById("competition").value;
 
-        document.getElementById("resultat").innerHTML =
+  const resultat = document.getElementById("resultat");
 
-        "Veuillez entrer les deux équipes.";
+  if (!equipe1 || !equipe2 || !competition) {
 
-    } else {
+    alert("Veuillez remplir tous les champs.");
 
-        document.getElementById("resultat").innerHTML =
+    return;
 
-        "Match sélectionné : " + e1 + " contre " + e2 +
+  }
 
-        ". Analyse IA à connecter prochainement.";
+  if (equipe1.toLowerCase() === equipe2.toLowerCase()) {
 
-    }
+    alert("Choisissez deux équipes différentes.");
+
+    return;
+
+  }
+
+  resultat.style.display = "block";
+
+  resultat.innerHTML = `
+
+    <h2>Analyse du match</h2>
+
+    <p><strong>${equipe1}</strong> contre <strong>${equipe2}</strong></p>
+
+    <p>Compétition : ${competition}</p>
+
+    <hr>
+
+    <p>🤖 Analyse en préparation.</p>
+
+    <p>Les statistiques réelles et les prédictions seront disponibles après connexion à une source de données football et à un moteur d'analyse.</p>
+
+  `;
 
 }
 
