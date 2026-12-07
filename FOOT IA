@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FOOT IA - Intelligence Football</title>
+
+<style>
+
+body {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background: #071b13;
+
+    color: white;
+
+    text-align: center;
+
+}
+
+header {
+
+    background: #0c3020;
+
+    padding: 25px;
+
+}
+
+h1 {
+
+    color: #20e878;
+
+    font-size: 38px;
+
+}
+
+main {
+
+    padding: 30px 15px;
+
+}
+
+.card {
+
+    background: #123b29;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    max-width: 450px;
+
+    margin: 20px auto;
+
+}
+
+input {
+
+    width: 85%;
+
+    padding: 13px;
+
+    margin: 10px;
+
+    border-radius: 8px;
+
+    border: none;
+
+}
+
+button {
+
+    background: #20e878;
+
+    color: #071b13;
+
+    padding: 14px 25px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+footer {
+
+    padding: 20px;
+
+    color: #aaa;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>FOOT IA</h1>
+
+    <p>L'intelligence artificielle au service du football</p>
+
+</header>
+
+<main>
+
+    <h2>Bienvenue sur FOOT IA</h2>
+
+    <p>Découvrez le football autrement grâce à l'intelligence artificielle.</p>
+
+    <div class="card">
+
+        <h2>Analyse de match</h2>
+
+        <input id="equipe1" placeholder="Équipe à domicile">
+
+        <input id="equipe2" placeholder="Équipe à l'extérieur">
+
+        <br><br>
+
+        <button onclick="analyser()">Analyser le match</button>
+
+        <p id="resultat"></p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Nos objectifs</h2>
+
+        <p>Analyse des équipes</p>
+
+        <p>Statistiques du football</p>
+
+        <p>Informations sur les matchs</p>
+
+        <p>Prédictions intelligentes à développer</p>
+
+    </div>
+
+</main>
+
+<footer>
+
+    © 2026 FOOT IA - Tous droits réservés
+
+</footer>
+
+<script>
+
+function analyser() {
+
+    let e1 = document.getElementById("equipe1").value;
+
+    let e2 = document.getElementById("equipe2").value;
+
+    if (e1 === "" || e2 === "") {
+
+        document.getElementById("resultat").innerHTML =
+
+        "Veuillez entrer les deux équipes.";
+
+    } else {
+
+        document.getElementById("resultat").innerHTML =
+
+        "Match sélectionné : " + e1 + " contre " + e2 +
+
+        ". Analyse IA à connecter prochainement.";
+
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>
