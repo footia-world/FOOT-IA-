@@ -1,20 +1,199 @@
 
-  text-align: center;
 
-  padding: 25px;
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FOOT IA - Football Intelligence</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{margin:0;background:#07111d;color:white;font-family:Arial,sans-serif}
+
+header{background:#0d1c2b;padding:22px 18px;border-bottom:1px solid #263b4b}
+
+.logo{font-size:27px;font-weight:bold;color:#24d68a}
+
+.logo span{color:white}
+
+header p{color:#a7b8c6;font-size:13px}
+
+nav{display:flex;gap:10px;overflow:auto;padding:15px;background:#0b1927}
+
+nav button{background:#172a3b;color:white;border:0;padding:12px 17px;border-radius:8px;white-space:nowrap}
+
+nav button.active{background:#16a36a}
+
+main{padding:18px;max-width:850px;margin:auto}
+
+h2{font-size:21px}
+
+.welcome{background:linear-gradient(130deg,#126c50,#102c3e);padding:25px;border-radius:15px;margin-bottom:22px}
+
+.welcome h1{font-size:27px;margin:0 0 10px}
+
+.welcome p{color:#d5eee3;line-height:1.5}
+
+.section{background:#112234;padding:17px;border-radius:12px;margin-bottom:15px}
+
+.match{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:1px solid #293c4d}
+
+.match:last-child{border:0}
+
+.team{font-weight:bold}
+
+.time{color:#28d88e;font-size:13px}
+
+.tag{background:#1d493c;color:#70efb4;padding:6px 9px;border-radius:6px;font-size:12px}
+
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+
+.stat{background:#172b3e;padding:18px;border-radius:10px}
+
+.stat strong{font-size:24px;color:#2cdd94}
+
+.stat p{color:#aabac8;font-size:13px}
+
+footer{text-align:center;padding:25px;color:#8295a6;font-size:12px}
+
+.page{display:none}
+
+.page.active{display:block}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">⚽ FOOT <span>IA</span></div>
+
+<p>FOOTBALL INTELLIGENCE · Votre espace football</p>
+
+</header>
+
+<nav>
+
+<button class="active" onclick="showPage('accueil',this)">Accueil</button>
+
+<button onclick="showPage('matchs',this)">Matchs</button>
+
+<button onclick="showPage('stats',this)">Statistiques</button>
+
+<button onclick="showPage('apropos',this)">À propos</button>
+
+</nav>
+
+<main>
+
+<section id="accueil" class="page active">
+
+<div class="welcome">
+
+<h1>Bienvenue sur FOOT IA !</h1>
+
+<p>Découvrez le monde du football grâce aux statistiques, aux résultats et aux analyses des équipes.</p>
+
+</div>
+
+<h2>Notre plateforme</h2>
+
+<div class="grid">
+
+<div class="stat"><strong>⚽</strong><p>Matchs de football</p></div>
+
+<div class="stat"><strong>📊</strong><p>Statistiques</p></div>
+
+<div class="stat"><strong>🏆</strong><p>Compétitions</p></div>
+
+<div class="stat"><strong>🤖</strong><p>Analyses pédagogiques</p></div>
+
+</div>
+
+</section>
+
+<section id="matchs" class="page">
+
+<h2>⚽ Matchs</h2>
+
+<div class="section">
+
+<p class="time">EXEMPLES DE PRÉSENTATION</p>
+
+<div class="match"><span class="team">Real Madrid</span><span>VS</span><span class="team">Barcelona</span></div>
+
+<div class="match"><span class="team">Arsenal</span><span>VS</span><span class="team">Chelsea</span></div>
+
+<div class="match"><span class="team">PSG</span><span>VS</span><span class="team">Marseille</span></div>
+
+<p style="color:#aabac8;font-size:12px">Matchs fictifs de démonstration, non actualisés.</p>
+
+</div>
+
+</section>
+
+<section id="stats" class="page">
+
+<h2>📊 Statistiques</h2>
+
+<div class="section">
+
+<h3>Analyse des équipes</h3>
+
+<p>Comparez les performances, les résultats et les statistiques des clubs.</p>
+
+<p style="color:#28d88e">Fonctionnalités statistiques à venir.</p>
+
+</div>
+
+</section>
+
+<section id="apropos" class="page">
+
+<h2>À propos de FOOT IA</h2>
+
+<div class="section">
+
+<p>FOOT IA est un projet consacré au football et à l'analyse des données sportives.</p>
+
+<p>Notre mission : rendre les informations footballistiques faciles à comprendre et accessibles à tous.</p>
+
+<p style="color:#28d88e">FOOT IA — Le football autrement.</p>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>© 2026 FOOT IA · Tous droits réservés</footer>
+
+<script>
+
+function showPage(id,button){
+
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+
+document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+
+document.getElementById(id).classList.add('active');
+
+button.classList.add('active');
 
 }
 
-h1 { color: #00e676; }
+</script>
 
-button {
+</body>
 
-  background: #00e676;
-
-  border: none;
-
-  padding: 15px 25px;
-
-  border-radius: 8px;
-
-  
+</html>
